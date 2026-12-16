@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Son datos personales: se generan solos al registrar movimientos.
+data/movimientos.csv
+data/movimientos.csv.tmp
