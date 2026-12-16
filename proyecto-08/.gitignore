@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+# Tiene datos personales: no debe subirse al repositorio.
+contactos.json
+contactos.json.tmp
