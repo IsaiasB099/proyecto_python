@@ -1,0 +1,180 @@
+[
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Qué devuelve len(\"hola\")?",
+    "opciones": [
+      "3",
+      "4",
+      "5",
+      "Un error"
+    ],
+    "correcta": "4"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Cuál de estos tipos es inmutable?",
+    "opciones": [
+      "list",
+      "dict",
+      "set",
+      "tuple"
+    ],
+    "correcta": "tuple"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Qué palabra clave define una función?",
+    "opciones": [
+      "func",
+      "def",
+      "function",
+      "lambda"
+    ],
+    "correcta": "def"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Cuánto vale 7 // 2?",
+    "opciones": [
+      "3",
+      "3.5",
+      "4",
+      "1"
+    ],
+    "correcta": "3"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Qué excepción lanza int(\"abc\")?",
+    "opciones": [
+      "TypeError",
+      "KeyError",
+      "ValueError",
+      "NameError"
+    ],
+    "correcta": "ValueError"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Qué método agrega un elemento al final de una lista?",
+    "opciones": [
+      "add",
+      "append",
+      "push",
+      "insert"
+    ],
+    "correcta": "append"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Qué devuelve una función sin return?",
+    "opciones": [
+      "0",
+      "False",
+      "None",
+      "Un error"
+    ],
+    "correcta": "None"
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "En Python, los índices de una lista empiezan en 1.",
+    "correcta": false
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "Un set puede tener elementos repetidos.",
+    "correcta": false
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "En Python, bool es una subclase de int.",
+    "correcta": true
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Cuál es la capital de Paraguay?",
+    "opciones": [
+      "Encarnación",
+      "Asunción",
+      "Ciudad del Este",
+      "Luque"
+    ],
+    "correcta": "Asunción"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Cuál es el planeta más grande del sistema solar?",
+    "opciones": [
+      "Saturno",
+      "Júpiter",
+      "Neptuno",
+      "La Tierra"
+    ],
+    "correcta": "Júpiter"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Quién escribió \"Cien años de soledad\"?",
+    "opciones": [
+      "Jorge Luis Borges",
+      "Julio Cortázar",
+      "Gabriel García Márquez",
+      "Augusto Roa Bastos"
+    ],
+    "correcta": "Gabriel García Márquez"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Cuál es el símbolo químico del oro?",
+    "opciones": [
+      "Or",
+      "Ag",
+      "Au",
+      "Fe"
+    ],
+    "correcta": "Au"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿Cuántos lados tiene un hexágono?",
+    "opciones": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correcta": "6"
+  },
+  {
+    "tipo": "multiple",
+    "enunciado": "¿En qué año llegó el ser humano a la Luna por primera vez?",
+    "opciones": [
+      "1959",
+      "1965",
+      "1969",
+      "1975"
+    ],
+    "correcta": "1969"
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "El Sol es una estrella.",
+    "correcta": true
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "Los murciélagos son aves.",
+    "correcta": false
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "El océano Pacífico es el más grande del mundo.",
+    "correcta": true
+  },
+  {
+    "tipo": "verdadero_falso",
+    "enunciado": "El número 1 es primo.",
+    "correcta": false
+  }
+]
