@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# El CSV limpio se regenera con main.py
+data/procesado/*
+!data/procesado/.gitkeep
