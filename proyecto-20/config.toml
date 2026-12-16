@@ -1,0 +1,10 @@
+# Las rutas relativas parten de la carpeta de este archivo.
+[rutas]
+entrada = "entrada"
+salida = "salida/informe_ventas.xlsx"
+
+[formato]
+# Formato numérico de Excel. Con centavos sería: '"US$" #,##0.00'
+moneda = '"₲" #,##0'
+# Color hexadecimal RRGGBB, sin el símbolo #
+color_encabezado = "1F4E78"

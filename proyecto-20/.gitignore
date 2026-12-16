@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# El informe se regenera con main.py
+salida/*
+!salida/.gitkeep
