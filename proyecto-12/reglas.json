@@ -1,0 +1,5 @@
+{
+  "Imágenes": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".svg", ".heic"],
+  "Documentos": [".pdf", ".doc", ".docx", ".odt", ".txt", ".md", ".xls", ".xlsx", ".ods", ".csv", ".ppt", ".pptx"],
+  "Videos": [".mp4", ".mkv", ".avi", ".mov", ".webm", ".wmv"]
+}
