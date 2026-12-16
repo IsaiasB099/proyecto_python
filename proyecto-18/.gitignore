@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Las sesiones son datos personales de quien usa el programa.
+data/
