@@ -1,0 +1,5 @@
+Nombre,Pclass,Sex,Age,SibSp,Parch,Fare,Embarked
+Ana,1,female,29,0,0,80,C
+Bruno,3,male,22,1,0,7.25,S
+Carla,2,female,,0,2,26,S
+Diego,3,male,4,1,1,16.7,

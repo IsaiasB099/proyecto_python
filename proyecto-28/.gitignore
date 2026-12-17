@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Se regenera con python -m src.entrenar
+modelos/*.joblib
