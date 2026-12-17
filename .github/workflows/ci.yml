@@ -1,0 +1,48 @@
+# GitHub solo lee workflows de la raíz del repositorio, por eso este archivo no
+# está dentro de proyecto-27/.
+name: CI proyecto 27
+
+on:
+  push:
+    branches: [main]
+    paths: ["proyecto-27/**", ".github/workflows/ci.yml"]
+  pull_request:
+    paths: ["proyecto-27/**", ".github/workflows/ci.yml"]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: proyecto-27
+
+jobs:
+  calidad:
+    runs-on: ubuntu-latest
+    strategy:
+      # Que falle una versión no cancela la otra: interesa ver ambos resultados.
+      fail-fast: false
+      matrix:
+        # La mínima admitida y la más nueva. Con comillas: 3.10 sería 3.1.
+        python-version: ["3.11", "3.14"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy
+      - run: pytest
+      - run: python -m build
+      # La instalación editable no detecta archivos que falten en el paquete;
+      # probar el .whl en un entorno limpio, sí.
+      - name: Probar el paquete instalado
+        run: |
+          python -m venv "$RUNNER_TEMP/limpio"
+          "$RUNNER_TEMP/limpio/bin/pip" install dist/*.whl
+          cd "$RUNNER_TEMP"
+          limpio/bin/notas --version
+          limpio/bin/notas add "Desde CI" --tag ci
+          limpio/bin/notas list

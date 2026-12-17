@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Nombre para pip. El paquete que se importa y el comando se llaman "notas".
+name = "notas-cli"
+version = "0.1.0"
+description = "Notas de consola con etiquetas, guardadas en SQLite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["typer>=0.15", "rich>=13"]
+
+[project.optional-dependencies]
+dev = ["build", "mypy>=1.13", "pytest>=8,<10", "pytest-cov>=6", "ruff>=0.8"]
+
+[project.scripts]
+# Entry point: pip crea un ejecutable "notas" que llama a app().
+notas = "notas.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# Sin esto, el paquete se instalaría solo con los .py y fallaría al abrir la base.
+notas = ["schema.sql", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=notas --cov-branch --cov-report=term-missing --cov-fail-under=80"
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+# Errores comunes, orden de imports, sintaxis moderna y posibles bugs.
+select = ["E", "W", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+files = ["src", "tests"]
