@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Se regenera con el comando indexar
+indice.json
+*.prof

@@ -1,0 +1,1 @@
+El ajedrez es un juego de estrategia para dos jugadores. Cada jugador mueve sus piezas sobre un tablero de 64 casillas e intenta dar jaque mate al rey contrario. Las aperturas, el medio juego y los finales requieren estudio distinto, y las computadoras hoy superan a cualquier campeón humano.
