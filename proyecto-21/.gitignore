@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# La base se crea sola al arrancar
+*.db
+*.db-journal
