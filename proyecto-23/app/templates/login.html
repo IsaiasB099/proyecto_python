@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_campo.html" import campo %}
+{% block titulo %}{{ titulo }}{% endblock %}
+{% block contenido %}
+<h2>{{ titulo }}</h2>
+<form method="post">
+  {{ form.hidden_tag() }}
+  {{ campo(form.nombre) }}
+  {{ campo(form.password) }}
+  {% if form.repetir %}{{ campo(form.repetir) }}{% endif %}
+  {{ form.enviar() }}
+</form>
+{% endblock %}

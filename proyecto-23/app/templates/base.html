@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Acortador{% endblock %}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 50rem; margin: 2rem auto; padding: 0 1rem; }
+    header { display: flex; justify-content: space-between; align-items: center; }
+    input[type=text], input[type=password] { width: 100%; padding: .5rem; box-sizing: border-box; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: .5rem; border-bottom: 1px solid #ccc; }
+    .url { word-break: break-all; }
+    .aviso { background: #eef4ff; padding: .5rem 1rem; }
+    .error { color: #b00020; }
+    .en-linea { display: inline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="{{ url_for('inicio') }}">Acortador</a></h1>
+    {% if g.usuario %}
+    <form method="post" action="{{ url_for('auth.logout') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      {{ g.usuario.nombre }} <button>Salir</button>
+    </form>
+    {% else %}
+    <nav>
+      <a href="{{ url_for('auth.login') }}">Entrar</a> ·
+      <a href="{{ url_for('auth.registro') }}">Crear cuenta</a>
+    </nav>
+    {% endif %}
+  </header>
+
+  {% for mensaje in get_flashed_messages() %}
+  <p class="aviso">{{ mensaje }}</p>
+  {% endfor %}
+
+  {% block contenido %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,8 @@
+{# Dibuja un campo con su etiqueta y sus errores; lo usan todos los formularios. #}
+{% macro campo(c) %}
+<p>
+  {{ c.label }}
+  {{ c() }}
+  {% for error in c.errors %}<span class="error">{{ error }}</span>{% endfor %}
+</p>
+{% endmacro %}

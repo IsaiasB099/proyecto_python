@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_campo.html" import campo %}
+{% block titulo %}Mis enlaces{% endblock %}
+{% block contenido %}
+<h2>Nuevo enlace</h2>
+<form method="post">
+  {{ form.hidden_tag() }}
+  {{ campo(form.url) }}
+  {{ form.enviar(value="Acortar") }}
+</form>
+
+<h2>Mis enlaces</h2>
+{% if enlaces %}
+<table>
+  <tr><th>Corto</th><th>Destino</th><th>Visitas</th><th>Creado</th><th></th></tr>
+  {% for enlace in enlaces %}
+  <tr>
+    <td><a href="{{ url_for('enlaces.redirigir', codigo=enlace.codigo) }}">{{ url_for('enlaces.redirigir', codigo=enlace.codigo, _external=True) }}</a></td>
+    <td class="url">{{ enlace.url }}</td>
+    <td>{{ enlace.visitas }}</td>
+    <td>{{ enlace.creado.strftime("%d/%m/%Y") }}</td>
+    <td>
+      <a href="{{ url_for('enlaces.editar', enlace_id=enlace.id) }}">Editar</a>
+      <form class="en-linea" method="post" action="{{ url_for('enlaces.borrar', enlace_id=enlace.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button>Borrar</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>Todavía no tenés enlaces.</p>
+{% endif %}
+{% endblock %}

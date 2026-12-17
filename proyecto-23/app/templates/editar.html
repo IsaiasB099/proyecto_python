@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "_campo.html" import campo %}
+{% block titulo %}Editar enlace{% endblock %}
+{% block contenido %}
+<h2>Editar {{ enlace.codigo }}</h2>
+<form method="post">
+  {{ form.hidden_tag() }}
+  {{ campo(form.url) }}
+  {{ form.enviar() }}
+  <a href="{{ url_for('enlaces.listar') }}">Cancelar</a>
+</form>
+{% endblock %}
